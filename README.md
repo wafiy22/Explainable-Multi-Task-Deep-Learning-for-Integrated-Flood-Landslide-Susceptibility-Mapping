@@ -34,9 +34,7 @@ The environment check writes `docs/sessionInfo.txt`, which should be retained wi
 source("scripts/run_all.R")
 ```
 
-The workflow stops at the first error. Correct that error before continuing; later messages such as `object 'fold_id' not found` are normally secondary errors.
-
-## Important corrections in this version
+## Important notes in this coding
 
 - The 84 one-hot channels are written as disk-backed INT1U GeoTIFFs; `rast(list)` and large in-memory layer lists are no longer used.
 - All elements of `EXPECTED_CLASSES` are converted to numeric vectors before raster comparison.
