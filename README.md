@@ -54,7 +54,7 @@ source("scripts/run_all.R")
 
 Use 64-bit R 4.5.x. RStudio Desktop is recommended but is not required; R is the software that executes the analysis. Windows users should also install Rtools45 when a package must be compiled from source.
 
-The complete 10 m workflow is memory- and storage-intensive. A practical configuration is 32–64 GB RAM, an SSD with substantial free space and, optionally, a compatible NVIDIA GPU for faster CNN training.
+The complete 10 m workflow is memory- and storage-intensive. A practical configuration is minimum 8 GB RAM, an SSD with substantial free space and, optionally, a compatible NVIDIA GPU for faster CNN training.
 
 Install the R packages once:
 
