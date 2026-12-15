@@ -7,8 +7,8 @@ This repository supports the manuscript **“Explainable Multi-Task Deep Learnin
 
 ## Repository and data links
 
-- Public code repository: https://doi.org/10.5281/zenodo.25227998
-- Archived software DOI: https://doi.org/10.5281/zenodo.25227998
+- Public code repository: https://github.com/wafiy22/Explainable-Multi-Task-Deep-Learning-for-Integrated-Flood-Landslide-Susceptibility-Mapping.git
+- Archived software DOI: https://cran.r-project.org/bin/windows/base/
 - Supporting dataset DOI: https://doi.org/10.5281/zenodo.25227998
 
 ## Quick start
@@ -100,13 +100,10 @@ The expected structure is:
 ```text
 D:/Langat_MultiHazard/
 ├── README.md
-├── LICENSE
-├── CITATION.cff
 ├── Langat_MultiHazard.Rproj
 ├── data/
 │   ├── predictors/
 │   └── targets/
-├── example_data/
 ├── scripts/
 │   ├── run_all.R
 │   ├── install_packages.R
@@ -115,8 +112,7 @@ D:/Langat_MultiHazard/
 │   ├── ...
 │   └── 11_multihazard_and_urban_analysis.R
 ├── outputs/
-├── tests/
-└── docs/
+
 ```
 
 The setup accepts both short filenames such as `slope.tif` and common alternatives such as `slope_class.tif`. Classified filenames are preferred when both classified and continuous files exist. If neither exists, the script reports the missing path.
@@ -308,33 +304,20 @@ When reporting a problem, provide:
 - the relevant raster filenames and class codes; and
 - enough information to reproduce the issue without restricted data.
 
-## 13. Citation and licence
 
-Replace the placeholders in `CITATION.cff` after the article and dataset receive their final bibliographic details and DOIs. The R source code is supplied under the MIT License. This licence applies only to the repository's code and documentation; it does not automatically permit redistribution of the source geospatial datasets.
-
-## 14. Code and data availability statement
+## 13. Code and data availability statement
 
 ```text
-The complete R workflow is publicly available from [GITHUB URL] and is
-archived in Zenodo at [SOFTWARE DOI]. The classified geospatial inputs,
+The complete R workflow is publicly available from https://github.com/wafiy22/Explainable-Multi-Task-Deep-Learning-for-Integrated-Flood-Landslide-Susceptibility-Mapping.git and is
+archived in Zenodo at https://cran.r-project.org/bin/windows/base/) The classified geospatial inputs,
 binary hazard targets, selected trained models, full-resolution susceptibility
-maps and supporting result tables are available from [DATASET DOI]. The
+maps and supporting result tables are available from https://doi.org/10.5281/zenodo.25227998. The
 repository provides installation instructions, dependency information, a user
 guide, an input/output guide and a tutorial. Where original geospatial inputs
 are subject to third-party licensing restrictions, their sources and
 acquisition procedures are documented and an openly shareable demonstration
 dataset should be supplied for testing the computational workflow.
 ```
-
-## 15. Before journal submission
-
-- Make the GitHub repository public.
-- Replace all GitHub and Zenodo placeholders.
-- Add a small demonstration or synthetic raster dataset to `example_data/` when the complete source data cannot be public.
-- Run the workflow from a fresh clone.
-- Save `sessionInfo()` output in `docs/sessionInfo.txt`.
-- Verify that the Zenodo dataset ZIP opens correctly and contains its own README and file manifest.
-- Confirm that every redistributed dataset permits the intended form of sharing.
 
 ## Methodological note
 
